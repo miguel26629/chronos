@@ -1,0 +1,80 @@
+{
+  "brand": {
+    "description": "Original watch designs and a journal on design, materials and craft."
+  },
+  "collection": {
+    "title": "Find the timepiece that speaks to you."
+  },
+  "hero": {
+    "href": "/shop"
+  },
+  "craft": {
+    "href": "/shop",
+    "cta": "Explore the collection"
+  },
+  "ui": {
+    "shopIntro": "Distinctive timepieces. Considered details. Find your own perspective.",
+    "searchPlaceholder": "Search by name, category or movement",
+    "productNote": "Prices and availability are confirmed by the store when you check out. Checkout runs in Stripe test mode: no card is charged and orders are not shipped.",
+    "available": "In stock",
+    "checkout": "Continue to checkout"
+  },
+  "contact": {
+    "notice": "Your message is saved in the WordPress contact inbox and deleted automatically after 30 days. Do not include sensitive information.",
+    "action": "Send message",
+    "success": "Your message has been saved.",
+    "failure": "The message could not be saved. Please retry."
+  },
+  "checkout": {
+    "title": "Checkout",
+    "notice": "Payments are processed by Stripe in test mode: use Stripe test card details. No card is charged and orders are not shipped. Prices and availability are confirmed by the store.",
+    "signIn": "Sign in to continue",
+    "submit": "Continue to secure checkout",
+    "pending": "Opening secure checkout…",
+    "unavailable": "Checkout is currently unavailable. Your bag has been kept.",
+    "gift": "Gift wrapping",
+    "instructions": "Delivery instructions",
+    "retry": "Start a new checkout",
+    "confirming": "Verifying your payment…",
+    "paid": "Payment confirmed",
+    "unpaid": "Payment has not been confirmed. Your bag has been kept.",
+    "signInToVerify": "Sign in to see this payment. If you paid, your order will appear in your account.",
+    "verifyFailed": "We couldn't check this payment just now. If you paid, your order will appear in your account.",
+    "verifyAgain": "Check again",
+    "account": "View your orders",
+    "noEmail": "Your order appears in your account.",
+    "missingSession": "This link does not include a payment to check. Your bag has been kept."
+  },
+  "account": {
+    "title": "Your account",
+    "signIn": "Sign in or create an account",
+    "orders": "Your orders",
+    "empty": "No orders yet.",
+    "failure": "Your orders could not be loaded. Sign in again or retry.",
+    "logout": "Sign out"
+  },
+  "fields": {
+    "name": "Name",
+    "email": "Email",
+    "subject": "Subject",
+    "message": "Message"
+  },
+  "auth": {
+    "login": "Sign in",
+    "register": "Create account",
+    "password": "Password",
+    "notice": "This is a Chronos account. Do not reuse a password from another service.",
+    "pending": "Please wait…",
+    "failure": "Sign-in or registration failed. Check your details and try again.",
+    "signInAgain": "Please sign in again.",
+    "name": "Name",
+    "email": "Email"
+  },
+  "footer": {
+    "note": "Considered design. A personal perspective.",
+    "copyright": "Chronos — Watches & Journal."
+  },
+  "preview": {
+    "notice": "Payments are processed by Stripe in test mode: no card is charged and orders are not shipped."
+  }
+}

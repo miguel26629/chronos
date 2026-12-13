@@ -1,0 +1,143 @@
+{
+  "image": "/images/hero.webp",
+  "imageAlt": "Chronos wristwatch",
+  "siteDescription": "Chronos: original watch designs, the current collection and a journal on watch design, materials and craft.",
+  "creator": {
+    "name": "Zahidul Islam",
+    "url": "https://github.com/Zahidulislam2222"
+  },
+  "routes": [
+    {
+      "path": "/",
+      "title": "Watches & Journal",
+      "description": "Discover Chronos: original watch designs, the current collection and a journal on watch design, materials and craft.",
+      "index": true
+    },
+    {
+      "path": "/shop",
+      "title": "The Watch Collection",
+      "description": "Browse the Chronos collection: Nocturne, Meridian and Pelagic, with specifications, imagery and prices.",
+      "index": true
+    },
+    {
+      "path": "/about",
+      "title": "Our Perspective",
+      "description": "The design perspective behind Chronos watches and the studio that creates them.",
+      "index": true
+    },
+    {
+      "path": "/blog",
+      "title": "The Journal",
+      "description": "Read the Chronos journal: perspectives on watch proportions, materials and design.",
+      "index": true
+    },
+    {
+      "path": "/contact",
+      "title": "Contact Chronos",
+      "description": "Find the Chronos developer's public contact profile or draft a note on your device. This website does not submit messages or collect contact details.",
+      "index": true
+    },
+    {
+      "path": "/privacy",
+      "title": "Privacy",
+      "description": "How the Chronos website uses local selection storage, hosting and security providers. Clear your saved selection and find privacy contact information.",
+      "index": true
+    },
+    {
+      "path": "/terms",
+      "title": "Terms of Use",
+      "description": "Terms of use for the Chronos website, store and checkout.",
+      "index": true
+    },
+    {
+      "path": "/accessibility",
+      "title": "Accessibility",
+      "description": "Explore Chronos using keyboard navigation, reduced motion and static image fallbacks. Find accessibility feedback and known limitations.",
+      "index": true
+    },
+    {
+      "path": "/cart",
+      "title": "Shopping Bag",
+      "description": "Review fictional timepieces saved on this device. No order is created.",
+      "index": false
+    },
+    {
+      "path": "/checkout",
+      "title": "Review Your Selection",
+      "description": "Chronos website only. Checkout and payments are disabled.",
+      "index": false
+    },
+    {
+      "path": "/checkout/success",
+      "title": "Checkout Information",
+      "description": "No purchase or payment is processed by this website.",
+      "index": false
+    },
+    {
+      "path": "/account",
+      "title": "Account Information",
+      "description": "No accounts are created by this website.",
+      "index": false
+    }
+  ],
+  "routeAliases": {
+    "/my-account": "/account"
+  },
+  "productSuffix": "Chronos Watch",
+  "productDisclosure": "",
+  "notFound": {
+    "title": "Page Not Found",
+    "description": "This page does not exist. Explore the Chronos design website from the home page."
+  },
+  "connected": {
+    "siteDescription": "Chronos: original watch designs, the current collection and a journal on watch design, materials and craft.",
+    "customPagePaths": [
+      "/",
+      "/shop",
+      "/blog",
+      "/cart",
+      "/checkout",
+      "/checkout/success",
+      "/account",
+      "/my-account",
+      "/contact"
+    ],
+    "routes": [
+      {
+        "path": "/",
+        "description": "Discover Chronos: original watch designs, the current collection and a journal on watch design, materials and craft."
+      },
+      {
+        "path": "/shop",
+        "description": "Browse the Chronos collection: Nocturne, Meridian and Pelagic, with specifications, imagery and prices."
+      },
+      {
+        "path": "/blog",
+        "description": "Read the published Chronos journal, with perspectives on watch design, materials and craftsmanship."
+      },
+      {
+        "path": "/contact",
+        "description": "Send a message to the Chronos team. Please do not include sensitive information."
+      },
+      {
+        "path": "/cart",
+        "description": "Review your selection before checkout. Prices and availability are confirmed by the store."
+      },
+      {
+        "path": "/checkout",
+        "title": "Checkout",
+        "description": "Sign in to continue to secure Stripe checkout."
+      },
+      {
+        "path": "/checkout/success",
+        "title": "Order Confirmation",
+        "description": "Check the status of your payment and view your orders."
+      },
+      {
+        "path": "/account",
+        "title": "Your Account",
+        "description": "Sign in to your Chronos account to view your orders."
+      }
+    ]
+  }
+}

@@ -1,0 +1,139 @@
+# ─── Dependencies ─────────────────────────────────────────────────
+node_modules/
+vendor/
+.phpunit.cache/
+
+# ─── Build Output ─────────────────────────────────────────────────
+dist/
+dist-ssr/
+
+# ─── Environment & Secrets ────────────────────────────────────────
+.env
+.env.*
+!.env.example
+!.env.docker.example
+*.local
+wp-config*.php
+*.sql
+
+# ─── Claude Code / AI Assistant ───────────────────────────────────
+.claude/
+CLAUDE.md
+
+# ─── Internal Planning (not for public repo) ─────────────────────
+BUILD_PLAN.md
+GCP_MIGRATION.md
+CREDENTIALS.md
+PROJECT-DOSSIER.md
+
+# ─── Private Evidence & Local Verification Artifacts ───────────────
+my-project-view/
+_live_before/
+_live_server/
+.local-deployment-manifests/
+playwright-report/
+test-results/
+coverage/
+wordpress/coverage/
+wordpress/wp-content/plugins/*/coverage/
+
+# ─── Documents ────────────────────────────────────────────────────
+*.docx
+*.doc
+*.pdf
+*.xlsx
+
+# ─── Logs ─────────────────────────────────────────────────────────
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ─── Editor / IDE ─────────────────────────────────────────────────
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ─── WordPress — uploads/media (too large for Git) ───────────────
+wordpress/wp-content/uploads/
+
+# ─── Misc root files (not needed in repo) ────────────────────────
+bun.lockb
+vercel.json
+
+# ─── WordPress — third-party plugins (install via WP-CLI) ────────
+wordpress/wp-content/plugins/woocommerce/
+wordpress/wp-content/plugins/advanced-custom-fields/
+wordpress/wp-content/plugins/wp-graphql/
+wordpress/wp-content/plugins/wp-mail-smtp/
+wordpress/wp-content/plugins/wpforms-lite/
+wordpress/wp-content/plugins/akismet/
+wordpress/wp-content/plugins/hello.php
+wordpress/wp-content/plugins/index.php
+wordpress/wp-content/plugins/google-listings-and-ads/
+wordpress/wp-content/plugins/pinterest-for-woocommerce/
+wordpress/wp-content/plugins/woocommerce-paypal-payments/
+wordpress/wp-content/plugins/wpgraphql-acf/
+wordpress/wp-content/plugins/wp-graphql-jwt-authentication-0.7.0/
+wordpress/wp-content/plugins/wp-graphql-woocommerce-v0.19.0/
+# Folder names created by the release-zip installs in wordpress/README.md
+wordpress/wp-content/plugins/wp-graphql-jwt-authentication/
+wordpress/wp-content/plugins/wp-graphql-woocommerce/
+wordpress/wp-content/plugins/headless-mode/
+wordpress/wp-content/plugins/chronos-hello/
+
+# ─── WordPress — default themes ──────────────────────────────────
+wordpress/wp-content/themes/twentytwentythree/
+wordpress/wp-content/themes/twentytwentyfour/
+wordpress/wp-content/themes/twentytwentyfive/
+wordpress/wp-content/themes/index.php
+
+# ─── WordPress — debug log ───────────────────────────────────────
+wordpress/wp-content/debug.log
+
+# Private project research and session memory
+/memory/
+/study/
+
+# Local verification tooling
+/tests/
+
+# Local Python integration artifacts and state
+wordpress/wp-content/plugins/chronos-bridge/vendor-*/
+**/__pycache__/
+**/.pytest_cache/
+**/.mypy_cache/
+**/.ruff_cache/
+**/.venv/
+*.egg-info/
+/integrations/meta-ads/build/
+/integrations/meta-ads/dist/
+/integrations/inventory/build/
+/integrations/inventory/dist/
+*.sqlite3
+*.sqlite3-journal
+*.sqlite3-wal
+*.sqlite3-shm
+
+# Local browser verification artifacts
+.playwright-mcp/
+# Project film exports and editing assets stay local.
+/project-film/
+
+# Private task tracker (global Rule 25)
+TASKS.md
+
+# Private, local-only working areas (never committed)
+/.worktrees/
+/.chronos-backup/
+/.work/
